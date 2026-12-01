@@ -26,7 +26,7 @@ role: Physics & Materials
 
 # Short bio (displayed in user profile at end of posts)
 bio: >
-  Notes on computational physics, materials science, scientific computing, and the occasional rabbit hole I fall into.
+  Notes on computational physics, science, scientific computing, and the occasional tangent.
   Powered by knitting and bright, acidic coffee.
 
 # Social Networking

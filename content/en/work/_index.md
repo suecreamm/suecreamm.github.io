@@ -5,7 +5,7 @@ type: landing
 sections:
   - block: markdown
     content:
-      title: Computational Work
+      title: Selected Computational Work
       text: |
         A small selection of computational projects, technical studies, and scientific tools.
     design:
